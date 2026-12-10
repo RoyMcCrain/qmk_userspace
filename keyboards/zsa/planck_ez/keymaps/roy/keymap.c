@@ -178,8 +178,6 @@ enum combos {
     C_XXX,
     C_SAVE,
     C_SELALL,
-    C_F13,
-    C_N_F13,
     C_JIS_TOGGLE,
     C_JIS_TOGGLE_WIN,
 };
@@ -191,8 +189,6 @@ const uint16_t PROGMEM naginata_combo[] = {KC_T, KC_N, COMBO_END};
 const uint16_t PROGMEM xxx_combo[] = {NG_J, NG_K, COMBO_END};
 const uint16_t PROGMEM save_combo[] = {KC_I, KC_O, COMBO_END};
 const uint16_t PROGMEM selall_combo[] = {KC_A, KC_DOT, COMBO_END};
-const uint16_t PROGMEM f13_combo[] = {KC_N, KC_S, COMBO_END};
-const uint16_t PROGMEM n_f13_combo[] = {NG_K, NG_L, COMBO_END};
 const uint16_t PROGMEM jis_toggle_combo[] = {KC_V, KC_K, COMBO_END};
 const uint16_t PROGMEM jis_toggle_win_combo[] = {KC_D, KC_T, COMBO_END};
 combo_t key_combos[] = {
@@ -203,8 +199,6 @@ combo_t key_combos[] = {
   [C_NAGINATA] = COMBO_ACTION(naginata_combo),
   [C_SAVE] = COMBO(save_combo, SAVE),
   [C_SELALL] = COMBO(selall_combo, SELALL),
-  [C_F13] = COMBO(f13_combo, KC_F13),
-  [C_N_F13] = COMBO(n_f13_combo, KC_F13),
   [C_JIS_TOGGLE] = COMBO_ACTION(jis_toggle_combo),
   [C_JIS_TOGGLE_WIN] = COMBO_ACTION(jis_toggle_win_combo),
 };
