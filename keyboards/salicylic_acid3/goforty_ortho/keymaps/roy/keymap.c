@@ -184,8 +184,6 @@ enum combos {
     C_N_ENTER,
     C_N_SAVE,
     C_N_SELALL,
-    C_F13,
-    C_N_F13,
     C_BOOT,
     C_JIS_TOGGLE,
     C_JIS_TOGGLE_WIN,
@@ -201,8 +199,6 @@ const uint16_t PROGMEM selall_combo[] = {KC_E, KC_A, COMBO_END};
 const uint16_t PROGMEM n_enter_combo[] = {NG_V, NG_M, COMBO_END};
 const uint16_t PROGMEM n_save_combo[] = {NG_F, NG_G, COMBO_END};
 const uint16_t PROGMEM n_selall_combo[] = {NG_D, NG_F, COMBO_END};
-const uint16_t PROGMEM f13_combo[] = {KC_T, KC_N, COMBO_END};
-const uint16_t PROGMEM n_f13_combo[] = {NG_K, NG_L, COMBO_END};
 const uint16_t PROGMEM boot_combo[] = {KC_Z, KC_B, COMBO_END};
 const uint16_t PROGMEM jis_toggle_combo[] = {KC_G, KC_D, COMBO_END};
 const uint16_t PROGMEM jis_toggle_win_combo[] = {KC_C, KC_S, COMBO_END};
@@ -217,8 +213,6 @@ combo_t key_combos[] = {
   [C_N_ENTER] = COMBO(n_enter_combo, KC_ENT),
   [C_N_SAVE] = COMBO(n_save_combo, SAVE),
   [C_N_SELALL] = COMBO(n_selall_combo, SELALL),
-  [C_F13] = COMBO(f13_combo, KC_F13),
-  [C_N_F13] = COMBO(n_f13_combo, KC_F13),
   [C_BOOT] = COMBO(boot_combo, QK_BOOT),
   [C_JIS_TOGGLE] = COMBO_ACTION(jis_toggle_combo),
   [C_JIS_TOGGLE_WIN] = COMBO_ACTION(jis_toggle_win_combo),

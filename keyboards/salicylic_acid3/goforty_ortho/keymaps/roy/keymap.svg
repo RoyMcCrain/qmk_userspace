@@ -360,12 +360,6 @@ path.combo {
 <rect rx="6" ry="6" x="154" y="42" width="28" height="26" class="combo"/>
 <text x="168" y="55" class="combo tap">SelAll</text>
 </g>
-<g class="combo combopos-5">
-<path d="M616,55 h-22 a6.0,6.0 0 0 0 -6.0,6.0 v4" class="combo"/>
-<path d="M616,55 h22 a6.0,6.0 0 0 1 6.0,6.0 v4" class="combo"/>
-<rect rx="6" ry="6" x="602" y="42" width="28" height="26" class="combo"/>
-<text x="616" y="55" class="combo tap">F13</text>
-</g>
 <g class="combo combopos-6">
 <path d="M700,-1 l0,18" class="combo"/>
 <path d="M700,-1 l0,66" class="combo"/>
@@ -1146,12 +1140,6 @@ path.combo {
 <rect rx="6" ry="6" x="546" y="42" width="28" height="26" class="combo"/>
 <text x="560" y="55" class="combo tap">薙刀式</text>
 <text x="560" y="66" class="combo hold">F12</text>
-</g>
-<g class="combo combopos-1">
-<path d="M616,55 h-22 a6.0,6.0 0 0 0 -6.0,6.0 v4" class="combo"/>
-<path d="M616,55 h22 a6.0,6.0 0 0 1 6.0,6.0 v4" class="combo"/>
-<rect rx="6" ry="6" x="602" y="42" width="28" height="26" class="combo"/>
-<text x="616" y="55" class="combo tap">F13</text>
 </g>
 <g class="combo combopos-2">
 <path d="M504,111 h-22 a6.0,6.0 0 0 0 -6.0,6.0 v4" class="combo"/>
